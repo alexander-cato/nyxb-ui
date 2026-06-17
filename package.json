@@ -43,10 +43,10 @@
     "tailwindcss": "^3.4.1",
     "tailwindcss-animate": "^1.0.7",
     "tsx": "^4.15.5",
-    "turbo": "^2.0.4",
-    "vite": "^5.4.1",
+    "turbo": "^2.9.14",
+    "vite": "^6.4.3",
     "vite-tsconfig-paths": "^4.2.0",
-    "vitest": "^2.0.5"
+    "vitest": "^3.2.6"
   },
   "devDependencies": {
     "@types/cli-progress": "^3.11.5",
